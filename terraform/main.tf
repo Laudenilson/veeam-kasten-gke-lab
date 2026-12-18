@@ -93,6 +93,11 @@ resource "google_container_node_pool" "primary" {
   cluster    = google_container_cluster.primary.name
   node_count = var.node_count_per_zone
 
+  depends_on = [
+    google_project_iam_member.node_logging,
+    google_project_iam_member.node_monitoring
+  ]
+
   node_config {
     machine_type    = var.node_machine_type
     service_account = google_service_account.gke_nodes.email
