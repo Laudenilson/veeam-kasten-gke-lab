@@ -4,3 +4,4 @@ cluster_name        = "kasten-linkding-lab"
 bucket_name         = "SUBSTITUA_POR_NOME_GLOBALMENTE_UNICO"
 node_machine_type   = "e2-standard-4"
 node_count_per_zone = 1
+node_locations      = ["southamerica-east1-a"]
