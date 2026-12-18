@@ -88,10 +88,11 @@ resource "google_container_cluster" "primary" {
 }
 
 resource "google_container_node_pool" "primary" {
-  name       = "primary-pool"
-  location   = var.region
-  cluster    = google_container_cluster.primary.name
-  node_count = var.node_count_per_zone
+  name           = "primary-pool"
+  location       = var.region
+  cluster        = google_container_cluster.primary.name
+  node_count     = var.node_count_per_zone
+  node_locations = var.node_locations
 
   depends_on = [
     google_project_iam_member.node_logging,
