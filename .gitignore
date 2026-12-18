@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.auto.tfvars
+!terraform.tfvars.example
+.kube/
+.env
+.env.*
+!.env.example
+.DS_Store
