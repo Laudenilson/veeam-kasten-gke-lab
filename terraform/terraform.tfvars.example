@@ -1,4 +1,4 @@
-project_id          = "SUBSTITUA_PELO_ID_DO_PROJETO"
+project_id          = "task-manager-cloud-native-2026"
 region              = "southamerica-east1"
 cluster_name        = "kasten-linkding-lab"
 bucket_name         = "SUBSTITUA_POR_NOME_GLOBALMENTE_UNICO"
