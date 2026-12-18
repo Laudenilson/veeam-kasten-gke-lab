@@ -46,9 +46,15 @@ variable "node_machine_type" {
 }
 
 variable "node_count_per_zone" {
-  description = "Nós por zona do cluster regional."
+  description = "Quantidade de nós em cada zona listada em node_locations."
   type        = number
   default     = 1
+}
+
+variable "node_locations" {
+  description = "Zonas que receberão nós; por padrão, uma única zona para reduzir custos."
+  type        = list(string)
+  default     = ["southamerica-east1-a"]
 }
 
 variable "bucket_name" {
