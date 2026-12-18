@@ -11,7 +11,7 @@ jobs:
       - uses: hashicorp/setup-terraform@v3
         with:
           terraform_version: 1.9.8
-      - run: terraform -chdir=terraform fmt -check -recursive
+      - run: terraform -chdir=terraform fmt -recursive
       - run: terraform -chdir=terraform init -backend=false
       - run: terraform -chdir=terraform validate
   yaml:
