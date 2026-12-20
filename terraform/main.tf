@@ -47,6 +47,7 @@ resource "google_service_account" "gke_nodes" {
 resource "google_container_cluster" "primary" {
   name                     = var.cluster_name
   location                 = var.region
+  node_locations           = var.node_locations
   network                  = google_compute_network.vpc.id
   subnetwork               = google_compute_subnetwork.gke.id
   networking_mode          = "VPC_NATIVE"
